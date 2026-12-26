@@ -1,0 +1,33 @@
+[Unit]
+Description=Boot Mode Chooser
+# Same ordering as plasmalogin.service, but it must finish before the login manager starts.
+# There is deliberately no Requires= in either direction: if this fails, login still starts.
+After=systemd-user-sessions.service getty@tty1.service kmsconvt@tty1.service plymouth-quit.service systemd-logind.service
+Before=plasmalogin.service graphical.target
+Conflicts=getty@tty1.service kmsconvt@tty1.service
+
+[Service]
+Type=oneshot
+User=@USER@
+SupplementaryGroups=input
+PAMName=boot-mode-chooser
+TTYPath=/dev/tty1
+TTYReset=yes
+TTYVHangup=yes
+StandardInput=tty-fail
+StandardOutput=journal
+StandardError=journal
+UtmpIdentifier=tty1
+UtmpMode=user
+RuntimeDirectory=boot-mode-chooser
+Environment=XDG_SESSION_TYPE=wayland
+Environment=QT_QPA_PLATFORM=wayland
+ExecStartPre=-/usr/bin/udevadm settle --timeout=5
+ExecStart=/usr/bin/cage -s -- /usr/bin/python3 -I /usr/local/lib/boot-mode-chooser/chooser.py --output /run/boot-mode-chooser/choice
+# "+" runs as root. ExecStopPost also runs after a crash or timeout, which selects gaming mode.
+ExecStopPost=+/usr/local/lib/boot-mode-chooser/apply-choice.sh
+# Upper limit so a hang can never block login.
+TimeoutStartSec=60
+
+[Install]
+WantedBy=graphical.target

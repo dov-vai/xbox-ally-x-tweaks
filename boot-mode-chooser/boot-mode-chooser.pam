@@ -1,0 +1,8 @@
+#%PAM-1.0
+# Only opens a logind session so Cage can use the display and input devices.
+# Nothing can authenticate through this service.
+auth     required pam_deny.so
+account  required pam_unix.so
+password required pam_deny.so
+session  required pam_unix.so
+session  required pam_systemd.so

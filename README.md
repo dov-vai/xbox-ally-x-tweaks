@@ -6,4 +6,5 @@ Made and tested on CachyOS (Handheld Edition) with KDE Plasma. Other distros may
 
 | Tweak | What it does |
 |---|---|
+| [boot-mode-chooser](boot-mode-chooser/) | Lets you pick Gaming Mode or Desktop Mode at boot |
 | [volume-curve](volume-curve/) | Makes the volume slider follow the Windows curve, so low volumes aren't nearly silent |
