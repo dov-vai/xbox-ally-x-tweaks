@@ -7,5 +7,6 @@ Made and tested on CachyOS (Handheld Edition) with KDE Plasma. Other distros may
 | Tweak | What it does |
 |---|---|
 | [boot-mode-chooser](boot-mode-chooser/) | Lets you pick Gaming Mode or Desktop Mode at boot |
+| [eden-retrodeck](eden-retrodeck/) | Runs the Eden emulator from RetroDECK in Gaming Mode, with the controller set up |
 | [sunshine-scaling](sunshine-scaling/) | Switches the desktop to 100% scale while streaming with Sunshine, and back to 200% afterwards |
 | [volume-curve](volume-curve/) | Makes the volume slider follow the Windows curve, so low volumes aren't nearly silent |
