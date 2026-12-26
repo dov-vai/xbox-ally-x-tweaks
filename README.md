@@ -2,6 +2,8 @@
 
 Linux tweaks for the ROG Xbox Ally X (RC73XA). Each folder is one tweak, with its own README and installer.
 
+Made and tested on CachyOS (Handheld Edition) with KDE Plasma. Other distros may work, but are untested.
+
 | Tweak | What it does |
 |---|---|
 | [volume-curve](volume-curve/) | Makes the volume slider follow the Windows curve, so low volumes aren't nearly silent |
