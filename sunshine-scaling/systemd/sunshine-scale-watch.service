@@ -1,0 +1,11 @@
+[Unit]
+Description=Restore display scale when a Moonlight client disconnects
+BindsTo=app-dev.lizardbyte.app.Sunshine.service
+After=app-dev.lizardbyte.app.Sunshine.service
+
+[Service]
+ExecStart=%h/.config/sunshine/scripts/scale-watch.sh
+Restart=on-failure
+
+[Install]
+WantedBy=app-dev.lizardbyte.app.Sunshine.service
