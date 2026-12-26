@@ -1,0 +1,7 @@
+# Xbox Ally X tweaks
+
+Linux tweaks for the ROG Xbox Ally X (RC73XA). Each folder is one tweak, with its own README and installer.
+
+| Tweak | What it does |
+|---|---|
+| [volume-curve](volume-curve/) | Makes the volume slider follow the Windows curve, so low volumes aren't nearly silent |
