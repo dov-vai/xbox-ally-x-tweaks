@@ -1,0 +1,11 @@
+{
+  "name": "Release Updater",
+  "author": "dov-vai",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["utility", "updates", "themes"],
+    "description": "Keeps CSS Loader themes and Decky plugins up to date from their GitHub releases.",
+    "image": ""
+  }
+}
