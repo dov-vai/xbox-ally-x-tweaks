@@ -228,7 +228,6 @@ function SourceRow({ source, disabled }: { source: Source; disabled: boolean }) 
       childrenLayout="inline"
       inlineWrap="keep-inline"
       childrenContainerWidth="min"
-      padding="compact"
     >
       <Focusable style={{ display: "flex", gap: "4px" }} flow-children="horizontal">
         {canUpdate && (
