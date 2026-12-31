@@ -6,7 +6,6 @@ andrefgneves/float
 # Plugins that aren't in the Decky store
 aarron-lee/DeckyPlumber
 aarron-lee/SimpleDeckyTDP
-piyush-tyagi-13/ally-vibe-control
 
 # The store's version is older
 honjow/HueSync
