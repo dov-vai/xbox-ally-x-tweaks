@@ -23,4 +23,6 @@ The Decky plugins and themes used on this device, for setting it up again after 
 
 5. Open Release Updater. Everything in [repos.txt](repos.txt) shows up there. Open each one and choose **Install**.
 
+6. Install [Vibration](../vibration/) with its own `install.sh`.
+
 Plugin settings live in `~/homebrew/settings`. Back up that folder to keep them too.

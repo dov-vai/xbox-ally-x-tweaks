@@ -1,0 +1,11 @@
+{
+  "name": "Vibration",
+  "author": "dov-vai",
+  "flags": ["root"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["controller", "root"],
+    "description": "Sets how strongly the ROG Ally's grips vibrate.",
+    "image": ""
+  }
+}

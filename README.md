@@ -13,4 +13,5 @@ Made and tested on CachyOS (Handheld Edition) with KDE Plasma. Other distros may
 | [inputplumber-watchdog](inputplumber-watchdog/) | Brings the controller back when it dies after switching between Gaming Mode and Desktop Mode |
 | [release-updater](release-updater/) | Decky plugin that updates CSS Loader themes and Decky plugins from their GitHub releases |
 | [sunshine-scaling](sunshine-scaling/) | Switches the desktop to 100% scale while streaming with Sunshine, and back to 200% afterwards |
+| [vibration](vibration/) | Decky plugin that sets how strongly the grips vibrate |
 | [volume-curve](volume-curve/) | Makes the volume slider follow the Windows curve, so low volumes aren't nearly silent |
