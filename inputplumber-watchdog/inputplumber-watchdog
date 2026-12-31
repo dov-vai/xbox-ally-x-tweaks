@@ -1,0 +1,14 @@
+#!/bin/bash
+# InputPlumber's virtual gamepad can die while the daemon keeps running
+# (ShadowBlip/InputPlumber#859), so systemd's Restart= never notices.
+# Watch the log for that failure and restart the service.
+journalctl -u inputplumber.service -f -n 0 -o cat | while IFS= read -r line; do
+    [[ $line == *"Error polling target device"* ]] || continue
+    echo "virtual gamepad died, restarting inputplumber"
+    sleep 2                                   # let the session switch settle
+    while IFS= read -r -t 0.1 _; do :; done   # drop errors from the old instance
+    # try-restart: leaves it alone if it was stopped on purpose
+    systemctl try-restart inputplumber.service || echo "restart failed"
+done
+# journalctl ended: exit non-zero so systemd starts us again
+exit 1
