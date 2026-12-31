@@ -7,6 +7,7 @@ Made and tested on CachyOS (Handheld Edition) with KDE Plasma. Other distros may
 | Tweak | What it does |
 |---|---|
 | [boot-mode-chooser](boot-mode-chooser/) | Lets you pick Gaming Mode or Desktop Mode at boot |
+| [decky-setup](decky-setup/) | List of the Decky plugins and themes in use, for setting them up again after a wipe |
 | [eden-retrodeck](eden-retrodeck/) | Runs the Eden emulator from RetroDECK in Gaming Mode, with the controller set up |
 | [gpu-memory](gpu-memory/) | Lets the GPU borrow more RAM, so larger AI models fit |
 | [inputplumber-watchdog](inputplumber-watchdog/) | Brings the controller back when it dies after switching between Gaming Mode and Desktop Mode |
